@@ -5,23 +5,23 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 const FEATURES = [
   {
     icon: Hand,
-    title: "Hand-Formed",
-    description: "Prepared with care rather than mass-produced, one batch at a time.",
+    title: "Elde Şekillendirilir",
+    description: "Seri üretim değil, özenle ve tek tek hazırlanır.",
   },
   {
     icon: Flame,
-    title: "Fire-Grilled",
-    description: "Cooked over high heat for authentic char, smoke and flavor.",
+    title: "Ateşte Izgara",
+    description: "Otantik kömür kokusu, tütsü ve lezzet için yüksek ateşte pişer.",
   },
   {
     icon: Wheat,
-    title: "Fresh Somun",
-    description: "Soft, warm flatbread made to complement the meat.",
+    title: "Taze Somun",
+    description: "Eti tamamlayan, yumuşacık ve sıcak ekmek.",
   },
   {
     icon: MapPinned,
-    title: "Bosnian Tradition",
-    description: "Inspired by the grilling traditions of Bosnia and Sarajevo.",
+    title: "Boşnak Geleneği",
+    description: "Bosna ve Saraybosna'nın mangal geleneğinden ilham alır.",
   },
 ];
 
@@ -30,8 +30,8 @@ export function FeatureCards() {
     <section className="bg-ink py-20 sm:py-28">
       <Container>
         <SectionHeading
-          eyebrow="Why Our Ćevapi"
-          title="What Makes Our Ćevapi Different?"
+          eyebrow="Neden Bizim Ćevapimiz"
+          title="Ćevapimizi Farklı Kılan Ne?"
           tone="dark"
         />
 

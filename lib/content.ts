@@ -12,18 +12,18 @@ export interface Review {
 
 export const reviews: Review[] = [
   {
-    quote: "[REAL GOOGLE REVIEW TO BE INSERTED]",
-    author: "Google Guest",
+    quote: "[GERÇEK GOOGLE YORUMU EKLENECEK]",
+    author: "Google Misafiri",
     isPlaceholder: true,
   },
   {
-    quote: "[REAL GOOGLE REVIEW TO BE INSERTED]",
-    author: "Google Guest",
+    quote: "[GERÇEK GOOGLE YORUMU EKLENECEK]",
+    author: "Google Misafiri",
     isPlaceholder: true,
   },
   {
-    quote: "[REAL GOOGLE REVIEW TO BE INSERTED]",
-    author: "Google Guest",
+    quote: "[GERÇEK GOOGLE YORUMU EKLENECEK]",
+    author: "Google Misafiri",
     isPlaceholder: true,
   },
 ];
@@ -35,50 +35,50 @@ export interface FaqItem {
 
 export const faqItems: FaqItem[] = [
   {
-    question: "What are ćevapi?",
+    question: "Ćevapi nedir?",
     answer:
-      "Ćevapi are small, hand-shaped grilled sausages made from seasoned minced meat, a staple of Bosnian and wider Balkan cuisine. Ours are formed by hand and grilled fresh to order over an open flame.",
+      "Ćevapi, baharatlı kıymadan elde şekillendirilip ızgarada pişirilen küçük sosislerdir; Boşnak ve daha geniş Balkan mutfağının bir klasiğidir. Bizimkiler elde şekillendirilir ve siparişe özel açık ateşte taze pişirilir.",
   },
   {
-    question: "What are ćevapi served with?",
+    question: "Ćevapi neyle servis edilir?",
     answer:
-      "Traditionally with warm somun flatbread, chopped raw onions, and kajmak — a rich, creamy dairy spread. It's a simple combination, and that's exactly the point.",
+      "Geleneksel olarak sıcak somun, çiğ doğranmış soğan ve kaymak — zengin, kremamsı bir süt ürünü — ile servis edilir. Basit bir kombinasyondur ve mesele de tam olarak budur.",
   },
   {
-    question: "Do you offer kajmak?",
-    answer: "Yes — kajmak is available as a side with any ćevapi or grill order.",
+    question: "Kaymak var mı?",
+    answer: "Evet — kaymak, her ćevapi veya ızgara siparişinde yan ürün olarak sunulur.",
   },
   {
-    question: "Do you offer vegetarian options?",
+    question: "Vejetaryen seçenekleriniz var mı?",
     answer:
-      "Our menu is grill-focused, but we offer vegetarian sides including grilled vegetables, fresh salad, somun and fries. Ask your server for the full list.",
+      "Menümüz ağırlıklı olarak ızgaraya odaklıdır, ancak ızgara sebze, taze salata, somun ve patates kızartması gibi vejetaryen yan ürünler sunuyoruz. Tam listesi için garsonunuza sorabilirsiniz.",
   },
   {
-    question: "Do you accept reservations?",
+    question: "Rezervasyon alıyor musunuz?",
     answer:
-      "[RESTAURANT TO CONFIRM RESERVATION POLICY] — please call us directly to check availability for your party size.",
+      "[REZERVASYON POLİTİKASI RESTORAN TARAFINDAN ONAYLANACAK] — grup büyüklüğünüz için müsaitliği kontrol etmek üzere lütfen bizi doğrudan arayın.",
   },
   {
-    question: "Do you offer takeaway?",
-    answer: "Yes, takeaway is available — call ahead and your order will be ready for pickup.",
+    question: "Paket servisi var mı?",
+    answer: "Evet, paket servisi mevcuttur — önceden ararsanız siparişiniz alım için hazır olur.",
   },
   {
-    question: "Do you offer delivery?",
+    question: "Eve teslimat yapıyor musunuz?",
     answer:
-      "Contactless delivery is available. [RESTAURANT TO CONFIRM DELIVERY PLATFORMS / COVERAGE AREA]",
+      "Temassız teslimat mevcuttur. [TESLİMAT PLATFORMLARI / KAPSAMA ALANI RESTORAN TARAFINDAN ONAYLANACAK]",
   },
   {
-    question: "Where can I park?",
-    answer: "[RESTAURANT TO CONFIRM LOCAL PARKING OPTIONS NEAR THE KORDONBOYU LOCATION]",
+    question: "Park yeri nerede?",
+    answer: "[KORDONBOYU KONUMU YAKININDAKİ PARK SEÇENEKLERİ RESTORAN TARAFINDAN ONAYLANACAK]",
   },
   {
-    question: "What are your opening hours?",
+    question: "Çalışma saatleriniz nedir?",
     answer:
-      "We're open daily — see the Visit Us section below for the full weekly schedule. [HOURS TO BE CONFIRMED BY RESTAURANT]",
+      "Her gün açığız — haftalık tam program için aşağıdaki Bize Ulaşın bölümüne göz atın. [SAATLER RESTORAN TARAFINDAN ONAYLANACAK]",
   },
   {
-    question: "Do you cater for groups?",
+    question: "Gruplara hizmet veriyor musunuz?",
     answer:
-      "We welcome large tables and groups. [RESTAURANT TO CONFIRM GROUP / CATERING POLICY] — call ahead so we can prepare.",
+      "Kalabalık masaları ve grupları memnuniyetle karşılıyoruz. [GRUP / CATERING POLİTİKASI RESTORAN TARAFINDAN ONAYLANACAK] — hazırlık yapabilmemiz için önceden arayın.",
   },
 ];

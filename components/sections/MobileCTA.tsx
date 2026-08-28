@@ -12,7 +12,7 @@ export function MobileCTA() {
   const items = [
     {
       key: "menu",
-      label: "Menu",
+      label: "Menü",
       icon: UtensilsCrossed,
       href: "/menu",
       event: "menu_click" as const,
@@ -20,7 +20,7 @@ export function MobileCTA() {
     hasOrdering
       ? {
           key: "order",
-          label: "Order",
+          label: "Sipariş",
           icon: ShoppingBag,
           href: restaurant.orderingUrl as string,
           event: "order_click" as const,
@@ -28,14 +28,14 @@ export function MobileCTA() {
       : null,
     {
       key: "directions",
-      label: "Directions",
+      label: "Yol Tarifi",
       icon: MapPin,
       href: restaurant.mapsUrl,
       event: "directions_click" as const,
     },
     {
       key: "call",
-      label: "Call",
+      label: "Ara",
       icon: Phone,
       href: `tel:${restaurant.phone}`,
       event: "call_click" as const,
@@ -51,7 +51,7 @@ export function MobileCTA() {
   return (
     <nav
       className="fixed inset-x-0 bottom-0 z-40 border-t border-ink/10 bg-cream/97 pb-[env(safe-area-inset-bottom)] backdrop-blur-sm lg:hidden"
-      aria-label="Quick actions"
+      aria-label="Hızlı işlemler"
     >
       <ul className={cn("grid", items.length === 3 ? "grid-cols-3" : "grid-cols-4")}>
         {items.map(({ key, label, icon: Icon, href, event }) => {

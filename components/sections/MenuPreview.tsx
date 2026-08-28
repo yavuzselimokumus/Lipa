@@ -9,9 +9,9 @@ export function MenuPreview() {
     <section id="menu" className="bg-paper py-20 sm:py-28">
       <Container>
         <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
-          <SectionHeading eyebrow="The Menu" title="Straight From the Grill" />
+          <SectionHeading eyebrow="Menü" title="Doğrudan Mangaldan" />
           <Button href="/menu" event="menu_click" variant="secondary" className="shrink-0">
-            View Full Menu
+            Tüm Menüyü Gör
           </Button>
         </div>
 

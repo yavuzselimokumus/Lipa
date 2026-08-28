@@ -31,22 +31,22 @@ export function SignatureDish() {
 
           <div className="lg:pl-6">
             <SectionHeading
-              eyebrow="The Signature"
-              title="Meet the Ćevapi"
+              eyebrow="İmza Lezzet"
+              title="Ćevapi ile Tanışın"
               className="max-w-xl"
             />
             <p className="mt-6 max-w-lg text-base leading-relaxed text-ink/75 sm:text-lg">
-              Small, hand-shaped grilled sausages of seasoned beef — a Bosnian
-              staple served simply, the way it&apos;s been done for generations.
-              Ours are rolled by hand, grilled over open flame, and served in
-              warm somun with fresh onions and kajmak.
+              Baharatlı dana kıymadan elde şekillendirilen küçük ızgara
+              sosisler — kuşaklardır aynı sadelikle servis edilen bir Boşnak
+              klasiği. Bizimkiler elde yuvarlanır, açık ateşte pişer ve sıcak
+              somunla, taze soğan ve kaymakla servis edilir.
             </p>
             <p className="font-display mt-6 text-xl italic text-burgundy sm:text-2xl">
-              Hand-formed. Fire-grilled. Served the Bosnian way.
+              Elde şekillendirilir. Ateşte pişer. Boşnak usulü servis edilir.
             </p>
             <div className="mt-9">
               <Button href="/menu" event="menu_click" size="lg">
-                See the Menu
+                Menüyü İncele
               </Button>
             </div>
           </div>

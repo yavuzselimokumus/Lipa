@@ -10,8 +10,8 @@ export const restaurant = {
   // REAL — from Google Business listing
   name: "Lipa",
   legalName: "Lipa Köfte & Ćevapi",
-  tagline: "Authentic Bosnian Grill",
-  cuisine: "Bosnian Ćevapi & Balkan Grill",
+  tagline: "Otantik Boşnak Mangalı",
+  cuisine: "Boşnak Ćevapi ve Balkan Mangalı",
   city: "Kartal",
   region: "İstanbul",
   neighborhood: "Kordonboyu",
@@ -58,12 +58,14 @@ export const restaurant = {
   // REAL — from listing ("₺400–800 per person", 238 respondents)
   priceRange: {
     label: "₺400–800",
-    unit: "per person",
+    unit: "kişi başı",
     respondents: 238,
   },
 
   // PLACEHOLDER — only today's closing time (22:30) is confirmed on the listing;
   // full week schedule below is a placeholder using that closing time as a guide.
+  // `day` stays in English — required as-is for the schema.org OpeningHoursSpecification
+  // URIs in StructuredData.tsx; translate only for display, in OpeningHours.tsx.
   hours: [
     { day: "Monday", open: "09:00", close: "22:30" },
     { day: "Tuesday", open: "09:00", close: "22:30" },
@@ -94,14 +96,14 @@ export const restaurant = {
   },
 
   seoKeywords: [
-    "Bosnian restaurant near me",
-    "Bosnian ćevapi",
-    "cevapi near me",
-    "authentic Bosnian food",
-    "Balkan restaurant Istanbul",
-    "Sarajevo ćevapi",
-    "best ćevapi in Kartal",
-    "Bosnian grill Istanbul",
+    "yakınımda boşnak restoranı",
+    "boşnak ćevapi",
+    "yakınımda cevapi",
+    "otantik boşnak yemekleri",
+    "istanbul balkan restoranı",
+    "saraybosna ćevapi",
+    "kartal'da en iyi ćevapi",
+    "kartal boşnak mangalı",
   ],
 
   siteUrl: "https://www.lipacevapi.com",

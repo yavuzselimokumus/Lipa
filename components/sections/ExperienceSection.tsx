@@ -5,24 +5,24 @@ import { cn } from "@/lib/cn";
 
 const EXPERIENCES = [
   {
-    title: "The Grill",
-    description: "Fresh food, prepared hot and fired to order.",
+    title: "Mangal",
+    description: "Taze yemek, sipariş üzerine sıcak pişer.",
     image: "/images/experience-grill.jpg",
-    alt: "Cured beef sizzling in a pan, sliced fresh at the table",
+    alt: "Tavada cızırdayan kuru et, sofrada taze dilimlenir",
     tall: false,
   },
   {
-    title: "The Table",
-    description: "Generous portions, meant to be shared.",
+    title: "Sofra",
+    description: "Paylaşmak için hazırlanmış bol porsiyonlar.",
     image: "/images/experience-table.jpg",
-    alt: "A generously shared table of cured beef, dips and warm bread",
+    alt: "Kuru et, mezeler ve sıcak ekmekle bol bir paylaşım sofrası",
     tall: true,
   },
   {
-    title: "The Welcome",
-    description: "Warm Balkan hospitality, every visit.",
+    title: "Karşılama",
+    description: "Her ziyarette sıcak Balkan misafirperverliği.",
     image: "/images/experience-welcome.jpg",
-    alt: "A guest hand-filling warm lavash with pulled beef and pepper",
+    alt: "Bir misafirin elle sıcak lavaşı kavurma et ve biberle doldurması",
     tall: false,
   },
 ];
@@ -32,8 +32,8 @@ export function ExperienceSection() {
     <section className="bg-cream py-20 sm:py-28">
       <Container>
         <SectionHeading
-          eyebrow="Visit Us"
-          title="Come Hungry. Leave Happy."
+          eyebrow="Deneyim"
+          title="Aç Gelin. Mutlu Gidin."
           align="center"
           className="mx-auto"
         />

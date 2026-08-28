@@ -23,25 +23,25 @@ const archivo = Archivo({
 export const metadata: Metadata = {
   metadataBase: new URL(restaurant.siteUrl),
   title: {
-    default: `Authentic Bosnian Ćevapi in ${restaurant.city} | ${restaurant.legalName}`,
+    default: `${restaurant.city}'da Otantik Boşnak Ćevapi | ${restaurant.legalName}`,
     template: `%s | ${restaurant.name}`,
   },
-  description: `Authentic Bosnian ćevapi, grilled fresh and served with warm somun, onions and traditional Balkan flavors at ${restaurant.legalName} in ${restaurant.city}, ${restaurant.region}.`,
+  description: `Otantik Boşnak ćevapi, ${restaurant.legalName}'de taze ızgara edilir; sıcak somun, soğan ve geleneksel Balkan lezzetleriyle ${restaurant.city}, ${restaurant.region}'da servis edilir.`,
   keywords: restaurant.seoKeywords,
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
-    locale: "en_US",
+    locale: "tr_TR",
     url: restaurant.siteUrl,
     siteName: restaurant.legalName,
-    title: `Authentic Bosnian Ćevapi in ${restaurant.city} | ${restaurant.legalName}`,
-    description: `Hand-formed, fire-grilled Bosnian ćevapi served with warm somun and kajmak at ${restaurant.legalName}.`,
+    title: `${restaurant.city}'da Otantik Boşnak Ćevapi | ${restaurant.legalName}`,
+    description: `${restaurant.legalName}'de elde şekillendirilmiş, ateşte ızgara Boşnak ćevapi; sıcak somun ve kaymakla servis edilir.`,
     images: [{ url: "/images/hero-cevapi.jpg", width: 1200, height: 630, alt: restaurant.legalName }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `Authentic Bosnian Ćevapi in ${restaurant.city} | ${restaurant.legalName}`,
-    description: `Hand-formed, fire-grilled Bosnian ćevapi served with warm somun and kajmak.`,
+    title: `${restaurant.city}'da Otantik Boşnak Ćevapi | ${restaurant.legalName}`,
+    description: `Elde şekillendirilmiş, ateşte ızgara Boşnak ćevapi; sıcak somun ve kaymakla servis edilir.`,
     images: ["/images/hero-cevapi.jpg"],
   },
   robots: { index: true, follow: true },
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${archivo.variable}`}>
+    <html lang="tr" className={`${fraunces.variable} ${archivo.variable}`}>
       <body className="flex min-h-screen flex-col bg-cream text-ink antialiased">
         <StructuredData />
         <Header />

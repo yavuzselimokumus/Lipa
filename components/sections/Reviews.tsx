@@ -9,14 +9,15 @@ export function Reviews() {
     <section className="bg-paper py-20 sm:py-28">
       <Container>
         <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-          <SectionHeading eyebrow="Testimonials" title="What Guests Say" />
+          <SectionHeading eyebrow="Misafir Yorumları" title="Misafirlerimiz Ne Diyor" />
           <div className="flex items-center gap-2 text-sm text-ink/60">
             <div className="flex" aria-hidden>
               {Array.from({ length: 5 }).map((_, i) => (
                 <Star key={i} className="h-4 w-4 fill-gold text-gold" strokeWidth={1} />
               ))}
             </div>
-            {restaurant.rating.value} on {restaurant.rating.source}
+            {restaurant.rating.source}&apos;da{" "}
+            {restaurant.rating.value.toLocaleString("tr-TR", { minimumFractionDigits: 1 })}
           </div>
         </div>
 
@@ -33,7 +34,7 @@ export function Reviews() {
               <figcaption className="mt-5 flex items-center justify-between text-xs text-ink/40">
                 <span>{review.author}</span>
                 <span className="rounded-full bg-ink/5 px-2 py-1 font-semibold uppercase tracking-wide">
-                  Pending sync
+                  Senkronizasyon bekleniyor
                 </span>
               </figcaption>
             </figure>

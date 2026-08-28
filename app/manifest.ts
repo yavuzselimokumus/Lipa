@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: restaurant.legalName,
     short_name: restaurant.name,
-    description: `Authentic Bosnian ćevapi & Balkan grill in ${restaurant.city}.`,
+    description: `${restaurant.city}'da otantik Boşnak ćevapi ve Balkan mangalı.`,
     start_url: "/",
     display: "standalone",
     background_color: "#f7f0e2",

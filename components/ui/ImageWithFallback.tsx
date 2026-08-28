@@ -29,7 +29,7 @@ export function ImageWithFallback({
           className
         )}
         role="img"
-        aria-label={typeof alt === "string" ? alt : "Image coming soon"}
+        aria-label={typeof alt === "string" ? alt : "Görsel yakında"}
       >
         <Flame className="h-10 w-10" strokeWidth={1.25} aria-hidden />
       </div>

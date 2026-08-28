@@ -11,7 +11,7 @@ export function MenuBrowser() {
   const [active, setActive] = useState<FilterId>("all");
 
   const tabs = useMemo(
-    () => [{ id: "all" as FilterId, label: "All" }, ...menuCategories.map((c) => ({ id: c.id, label: c.shortLabel }))],
+    () => [{ id: "all" as FilterId, label: "Tümü" }, ...menuCategories.map((c) => ({ id: c.id, label: c.shortLabel }))],
     []
   );
 

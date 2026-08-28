@@ -44,12 +44,12 @@ export function MenuItemCard({
           <div className="mt-2 flex items-center gap-3">
             {item.vegetarian && (
               <span className="flex items-center gap-1 text-xs font-medium text-ink/45">
-                <Leaf className="h-3.5 w-3.5" strokeWidth={1.75} /> Vegetarian
+                <Leaf className="h-3.5 w-3.5" strokeWidth={1.75} /> Vejetaryen
               </span>
             )}
             {item.spicy && (
               <span className="flex items-center gap-1 text-xs font-medium text-ink/45">
-                <Flame className="h-3.5 w-3.5" strokeWidth={1.75} /> Spicy
+                <Flame className="h-3.5 w-3.5" strokeWidth={1.75} /> Acılı
               </span>
             )}
           </div>

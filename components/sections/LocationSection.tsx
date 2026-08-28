@@ -10,7 +10,7 @@ export function LocationSection() {
   return (
     <section id="visit" className="bg-cream py-20 sm:py-28">
       <Container>
-        <SectionHeading eyebrow="Visit Us" title="Come Find Us" />
+        <SectionHeading eyebrow="Bize Ulaşın" title="Bizi Bulun" />
 
         <div className="mt-12 grid gap-10 lg:grid-cols-2 lg:gap-14">
           <div className="flex flex-col gap-8">
@@ -35,7 +35,7 @@ export function LocationSection() {
             <div className="flex items-start gap-4">
               <Clock className="mt-0.5 h-5 w-5 shrink-0 text-burgundy" strokeWidth={1.75} />
               <div className="w-full max-w-xs">
-                <h3 className="font-display text-lg text-ink">Opening Hours</h3>
+                <h3 className="font-display text-lg text-ink">Çalışma Saatleri</h3>
                 <div className="mt-2">
                   <OpeningHours />
                 </div>
@@ -45,7 +45,7 @@ export function LocationSection() {
             <div className="flex items-start gap-4">
               <Phone className="mt-0.5 h-5 w-5 shrink-0 text-burgundy" strokeWidth={1.75} />
               <div>
-                <h3 className="font-display text-lg text-ink">Phone</h3>
+                <h3 className="font-display text-lg text-ink">Telefon</h3>
                 <a
                   href={`tel:${restaurant.phone}`}
                   className="mt-1 block text-sm text-ink/65 hover:text-ink"
@@ -58,13 +58,13 @@ export function LocationSection() {
             {restaurant.amenities.wheelchairAccessible && (
               <div className="flex items-start gap-4">
                 <Accessibility className="mt-0.5 h-5 w-5 shrink-0 text-burgundy" strokeWidth={1.75} />
-                <p className="text-sm text-ink/65">Wheelchair accessible entrance and seating.</p>
+                <p className="text-sm text-ink/65">Tekerlekli sandalye erişimine uygun giriş ve oturma alanı.</p>
               </div>
             )}
 
             <div className="flex flex-col gap-3 pt-2 sm:flex-row">
               <Button href={restaurant.mapsUrl} event="directions_click" external size="lg">
-                Get Directions
+                Yol Tarifi Al
               </Button>
               <Button
                 href={`tel:${restaurant.phone}`}
@@ -72,7 +72,7 @@ export function LocationSection() {
                 variant="secondary"
                 size="lg"
               >
-                Call Us
+                Bizi Arayın
               </Button>
             </div>
           </div>

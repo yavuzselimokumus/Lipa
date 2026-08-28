@@ -3,11 +3,11 @@ import { Container } from "@/components/ui/Container";
 import { restaurant } from "@/lib/restaurant";
 
 const POINTS = [
-  "Authentic Bosnian recipe",
-  "Freshly grilled to order",
-  "Premium ingredients",
-  "Traditional somun",
-  "Family hospitality",
+  "Otantik Boşnak tarifi",
+  "Siparişe özel taze ızgara",
+  "Premium malzemeler",
+  "Geleneksel somun",
+  "Aile sıcaklığında misafirperverlik",
 ];
 
 export function TrustBar() {
@@ -25,11 +25,13 @@ export function TrustBar() {
             ))}
           </div>
           <p className="text-sm text-ink/80">
-            <span className="font-semibold text-ink">{restaurant.rating.value}</span>{" "}
-            &middot; {restaurant.rating.count.toLocaleString("en-US")} {restaurant.rating.source}{" "}
-            reviews
+            <span className="font-semibold text-ink">
+              {restaurant.rating.value.toLocaleString("tr-TR", { minimumFractionDigits: 1 })}
+            </span>{" "}
+            &middot; {restaurant.rating.count.toLocaleString("tr-TR")} {restaurant.rating.source}{" "}
+            yorumu
             <span className="ml-1 text-ink/55">
-              — loved by locals &amp; Balkan food lovers
+              — yerel halk ve Balkan mutfağı severlerin favorisi
             </span>
           </p>
         </div>

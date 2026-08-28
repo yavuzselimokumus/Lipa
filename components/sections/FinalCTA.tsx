@@ -19,17 +19,18 @@ export function FinalCTA() {
 
       <Container className="relative max-w-2xl text-center">
         <h2 className="font-display text-4xl leading-tight text-cream sm:text-5xl">
-          Your Table Is Waiting.
+          Masanız Sizi Bekliyor.
         </h2>
         <p className="mx-auto mt-5 max-w-md text-base leading-relaxed text-cream/80 sm:text-lg">
-          Come taste authentic Bosnian grill, served hot and made for sharing.
+          Otantik Boşnak mangalının tadına bakın — sıcak servis edilir,
+          paylaşmak için hazırlanır.
         </p>
         <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
           <Button href="/menu" event="menu_click" size="lg">
-            View Menu
+            Menüyü Gör
           </Button>
           <Button href={restaurant.mapsUrl} event="directions_click" variant="ghost" size="lg" external>
-            Get Directions
+            Yol Tarifi Al
           </Button>
           <Button
             href={`tel:${restaurant.phone}`}
@@ -37,7 +38,7 @@ export function FinalCTA() {
             variant="ghost"
             size="lg"
           >
-            Call Now
+            Hemen Ara
           </Button>
         </div>
       </Container>

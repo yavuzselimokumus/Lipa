@@ -20,7 +20,7 @@ export function FAQ() {
   return (
     <section className="bg-paper py-20 sm:py-28">
       <Container className="max-w-3xl">
-        <SectionHeading eyebrow="FAQ" title="Good to Know" align="center" className="mx-auto" />
+        <SectionHeading eyebrow="SSS" title="Bilmekte Fayda Var" align="center" className="mx-auto" />
         <div className="mt-12">
           <Accordion items={faqItems} />
         </div>

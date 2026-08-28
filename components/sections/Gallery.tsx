@@ -40,7 +40,7 @@ export function Gallery() {
     <section id="gallery" className="bg-paper py-20 sm:py-28">
       <Container>
         <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
-          <SectionHeading eyebrow="Gallery" title="A Taste of the Grill" />
+          <SectionHeading eyebrow="Galeri" title="Mangaldan Bir Lezzet" />
           <Button
             href={restaurant.social.instagram}
             event="instagram_click"
@@ -48,7 +48,7 @@ export function Gallery() {
             icon={<InstagramIcon className="h-4 w-4" />}
             external
           >
-            Follow Us
+            Bizi Takip Edin
           </Button>
         </div>
 
@@ -62,7 +62,7 @@ export function Gallery() {
                 "group relative aspect-square overflow-hidden rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2",
                 spanClass[image.span ?? "normal"]
               )}
-              aria-label={`View larger: ${image.alt}`}
+              aria-label={`Büyüt: ${image.alt}`}
             >
               <ImageWithFallback
                 src={image.src}
@@ -81,7 +81,7 @@ export function Gallery() {
         <div
           role="dialog"
           aria-modal="true"
-          aria-label="Gallery image viewer"
+          aria-label="Galeri görüntüleyici"
           className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/95 p-4"
           onClick={() => setActive(null)}
         >
@@ -89,7 +89,7 @@ export function Gallery() {
             type="button"
             onClick={() => setActive(null)}
             className="absolute right-5 top-5 flex h-11 w-11 items-center justify-center rounded-full text-cream hover:bg-cream/10"
-            aria-label="Close gallery viewer"
+            aria-label="Galeriyi kapat"
           >
             <X className="h-6 w-6" />
           </button>
@@ -101,7 +101,7 @@ export function Gallery() {
               setActive((i) => (i === null ? i : (i - 1 + galleryImages.length) % galleryImages.length));
             }}
             className="absolute left-2 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full text-cream hover:bg-cream/10 sm:left-6"
-            aria-label="Previous image"
+            aria-label="Önceki görsel"
           >
             <ChevronLeft className="h-7 w-7" />
           </button>
@@ -126,7 +126,7 @@ export function Gallery() {
               setActive((i) => (i === null ? i : (i + 1) % galleryImages.length));
             }}
             className="absolute right-2 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full text-cream hover:bg-cream/10 sm:right-6"
-            aria-label="Next image"
+            aria-label="Sonraki görsel"
           >
             <ChevronRight className="h-7 w-7" />
           </button>

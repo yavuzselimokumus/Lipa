@@ -7,12 +7,12 @@ import { TrackedLink } from "@/components/ui/TrackedLink";
 import { restaurant } from "@/lib/restaurant";
 
 const NAV_LINKS = [
-  { label: "Home", href: "/" },
-  { label: "Menu", href: "/menu" },
-  { label: "Our Story", href: "/#story" },
-  { label: "Gallery", href: "/#gallery" },
-  { label: "Visit Us", href: "/#visit" },
-  { label: "Contact", href: "/#visit" },
+  { label: "Anasayfa", href: "/" },
+  { label: "Menü", href: "/menu" },
+  { label: "Hikayemiz", href: "/#story" },
+  { label: "Galeri", href: "/#gallery" },
+  { label: "Bize Ulaşın", href: "/#visit" },
+  { label: "İletişim", href: "/#visit" },
 ];
 
 export function Footer() {
@@ -25,7 +25,7 @@ export function Footer() {
           <div>
             <p className="font-display text-2xl">{restaurant.name}</p>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-cream/60">
-              Authentic Bosnian ćevapi &amp; Balkan grill.
+              Otantik Boşnak ćevapi ve Balkan mangalı.
             </p>
             <div className="mt-5 flex items-center gap-3">
               <TrackedLink
@@ -33,14 +33,14 @@ export function Footer() {
                 event="instagram_click"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-cream/20 transition-colors hover:bg-cream/10"
               >
-                <span className="sr-only">Follow us on Instagram</span>
+                <span className="sr-only">Instagram&apos;da bizi takip edin</span>
                 <InstagramIcon className="h-4 w-4" />
               </TrackedLink>
               <a
                 href={restaurant.social.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Follow us on Facebook"
+                aria-label="Facebook'ta bizi takip edin"
                 className="flex h-10 w-10 items-center justify-center rounded-full border border-cream/20 transition-colors hover:bg-cream/10"
               >
                 <FacebookIcon className="h-4 w-4" />
@@ -48,9 +48,9 @@ export function Footer() {
             </div>
           </div>
 
-          <nav aria-label="Footer">
+          <nav aria-label="Alt bilgi">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cream/40">
-              Explore
+              Keşfet
             </p>
             <ul className="mt-4 space-y-3">
               {NAV_LINKS.map((link) => (
@@ -65,7 +65,7 @@ export function Footer() {
 
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cream/40">
-              Contact
+              İletişim
             </p>
             <ul className="mt-4 space-y-3 text-sm text-cream/70">
               <li className="flex items-start gap-2">
@@ -91,7 +91,7 @@ export function Footer() {
 
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cream/40">
-              Opening Hours
+              Çalışma Saatleri
             </p>
             <div className="mt-4">
               <OpeningHours tone="dark" />
@@ -101,16 +101,16 @@ export function Footer() {
 
         <div className="flex flex-col gap-4 border-t border-cream/10 py-6 text-xs text-cream/45 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            {restaurant.legalName} — Authentic Bosnian Ćevapi &amp; Balkan Grill in{" "}
-            {restaurant.city}.
+            {restaurant.legalName} — {restaurant.city}&apos;da Otantik Boşnak
+            Ćevapi ve Balkan Mangalı.
           </p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-            <span>© {year} {restaurant.name}. All rights reserved.</span>
+            <span>© {year} {restaurant.name}. Tüm hakları saklıdır.</span>
             <Link href="/privacy" className="hover:text-cream/70">
-              Privacy Policy
+              Gizlilik Politikası
             </Link>
             <Link href="/terms" className="hover:text-cream/70">
-              Terms
+              Kullanım Şartları
             </Link>
           </div>
         </div>

@@ -8,17 +8,17 @@ export function CultureSection() {
 
       <Container className="relative max-w-3xl text-center">
         <p className="text-xs font-semibold uppercase tracking-[0.28em] text-gold-soft">
-          Balkan Food Culture
+          Balkan Mutfak Kültürü
         </p>
         <h2 className="font-display mt-5 text-3xl leading-tight text-cream sm:text-4xl">
-          More Than a Meal.
+          Bir Yemekten Fazlası.
           <br />
-          It&apos;s a Tradition.
+          Bir Gelenek.
         </h2>
         <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-cream/80 sm:text-lg">
-          Across Bosnia, ćevapi is a social dish — grilled to order, eaten with
-          your hands, and shared across a crowded table. It&apos;s less about the
-          recipe than the ritual: good fire, good bread, and good company.
+          Bosna genelinde ćevapi sosyal bir yemektir — siparişe özel ızgara
+          edilir, elle yenir ve kalabalık bir sofrada paylaşılır. Mesele
+          tarifden çok ritüeldir: iyi ateş, iyi ekmek ve iyi arkadaşlık.
         </p>
       </Container>
     </section>

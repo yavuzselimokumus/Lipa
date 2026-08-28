@@ -11,11 +11,11 @@ import { cn } from "@/lib/cn";
 import { trackEvent } from "@/lib/analytics";
 
 const NAV_LINKS = [
-  { label: "Home", href: "/" },
-  { label: "Menu", href: "/menu" },
-  { label: "Our Story", href: "/#story" },
-  { label: "Gallery", href: "/#gallery" },
-  { label: "Visit Us", href: "/#visit" },
+  { label: "Anasayfa", href: "/" },
+  { label: "Menü", href: "/menu" },
+  { label: "Hikayemiz", href: "/#story" },
+  { label: "Galeri", href: "/#gallery" },
+  { label: "Bize Ulaşın", href: "/#visit" },
 ];
 
 export function Header() {
@@ -60,7 +60,7 @@ export function Header() {
           <span className="sr-only"> — {restaurant.legalName}</span>
         </Link>
 
-        <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-8 lg:flex" aria-label="Ana menü">
           {NAV_LINKS.map((link) => (
             <Link
               key={link.href}
@@ -83,12 +83,12 @@ export function Header() {
               "flex h-11 w-11 items-center justify-center rounded-full border transition-colors hover:opacity-70",
               solid ? "border-ink/20 text-ink" : "border-cream/40 text-cream"
             )}
-            aria-label={`Call ${restaurant.name} at ${restaurant.phoneDisplay}`}
+            aria-label={`${restaurant.name}'i ${restaurant.phoneDisplay} numarasından ara`}
           >
             <Phone className="h-4 w-4" strokeWidth={1.75} />
           </a>
           <Button href="/menu" event="menu_click" size="md">
-            View Menu
+            Menüyü Gör
           </Button>
         </div>
 
@@ -101,7 +101,7 @@ export function Header() {
           )}
           aria-expanded={open}
           aria-controls="mobile-menu"
-          aria-label={open ? "Close menu" : "Open menu"}
+          aria-label={open ? "Menüyü kapat" : "Menüyü aç"}
         >
           {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
@@ -128,7 +128,7 @@ export function Header() {
             ))}
             <div className="mt-3 flex flex-col gap-3 px-3 pb-2">
               <Button href="/menu" event="menu_click" className="w-full">
-                View Menu
+                Menüyü Gör
               </Button>
               <Button
                 href={`tel:${restaurant.phone}`}
@@ -136,7 +136,7 @@ export function Header() {
                 variant="secondary"
                 className="w-full"
               >
-                Call Now
+                Hemen Ara
               </Button>
             </div>
           </Container>

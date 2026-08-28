@@ -7,30 +7,30 @@ export interface GalleryImage {
 export const galleryImages: GalleryImage[] = [
   {
     src: "/images/gallery/grilled-sausages.jpg",
-    alt: "Grilled sausages drizzled with melted cheese, served sizzling on a stone plate at Lipa",
+    alt: "Lipa'da taş tabakta servis edilen, eritilmiş peynirli sıcak ızgara sosisler",
     span: "wide",
   },
   {
     src: "/images/gallery/tuzlama-detail.jpg",
-    alt: "Close-up of pan-seared cured beef being cut at the table",
+    alt: "Sofrada dilimlenen tavada pişmiş kuru etin yakın çekimi",
     span: "tall",
   },
   {
     src: "/images/gallery/wrap-filling.jpg",
-    alt: "A guest filling warm lavash with pulled beef and a green pepper",
+    alt: "Bir misafirin sıcak lavaşı kavurma et ve yeşil biberle doldurması",
   },
   {
     src: "/images/gallery/plate-wrap.jpg",
-    alt: "Plated wrap with pulled beef, bulgur pilaf and grilled green pepper",
+    alt: "Kavurma et, bulgur pilavı ve ızgara yeşil biberle tabaklanmış sarma",
   },
   {
     src: "/images/gallery/cheese-pull.jpg",
-    alt: "Melted cheese pulling over a skillet of sautéed mushrooms",
+    alt: "Sote mantarlı tavada uzayan eritilmiş peynir",
     span: "tall",
   },
   {
     src: "/images/gallery/table-spread.jpg",
-    alt: "A shared table spread of cured beef, dips, warm bread and a saç tava skillet",
+    alt: "Kuru et, mezeler, sıcak ekmek ve saç tavadan oluşan paylaşımlı bir sofra",
     span: "wide",
   },
 ];

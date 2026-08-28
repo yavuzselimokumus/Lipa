@@ -105,7 +105,14 @@ export function Footer() {
             Ćevapi ve Balkan Mangalı.
           </p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-            <span>© {year} {restaurant.name}. Tüm hakları saklıdır.</span>
+            <a
+              href="https://godicsoft.com/tr/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors hover:text-cream/70"
+            >
+              © {year} Godicsoft
+            </a>
             <Link href="/privacy" className="hover:text-cream/70">
               Gizlilik Politikası
             </Link>

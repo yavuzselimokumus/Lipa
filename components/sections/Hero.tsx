@@ -10,7 +10,7 @@ export function Hero() {
       <div className="absolute inset-0">
         <ImageWithFallback
           src="/images/hero-cevapi.jpg"
-          alt="Freshly grilled Bosnian ćevapi on a sizzling plate with warm somun, chopped onions and kajmak"
+          alt="Grilled sausages drizzled with melted cheese, served sizzling at Lipa"
           fill
           priority
           sizes="100vw"

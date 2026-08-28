@@ -38,7 +38,7 @@ export function StorySection() {
           <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2rem] lg:aspect-[6/5]">
             <ImageWithFallback
               src="/images/story-atmosphere.jpg"
-              alt="Warm interior atmosphere at Lipa, guests sharing a table over grilled ćevapi"
+              alt="A shared table spread of cured beef, dips, warm bread and a saç tava skillet at Lipa"
               fill
               sizes="(min-width: 1024px) 45vw, 90vw"
               className="object-cover"

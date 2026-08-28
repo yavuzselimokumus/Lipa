@@ -9,7 +9,7 @@ export function FinalCTA() {
       <div className="absolute inset-0">
         <ImageWithFallback
           src="/images/final-cta-cevapi.jpg"
-          alt="Close-up of freshly grilled ćevapi with char marks and steam rising"
+          alt="Melted cheese pulling over a skillet of sautéed mushrooms at Lipa"
           fill
           sizes="100vw"
           className="object-cover"

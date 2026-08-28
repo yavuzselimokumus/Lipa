@@ -12,7 +12,7 @@ export function SignatureDish() {
             <div className="relative aspect-[4/5] w-full max-w-md overflow-hidden rounded-[2rem] sm:aspect-[5/6]">
               <ImageWithFallback
                 src="/images/signature-cevapi-plate.jpg"
-                alt="A hand-formed ćevapi plate fire-grilled with char marks, served with somun and onions"
+                alt="A plated wrap with pulled beef, bulgur pilaf and grilled green pepper at Lipa"
                 fill
                 sizes="(min-width: 1024px) 40vw, 90vw"
                 className="object-cover"
@@ -21,7 +21,7 @@ export function SignatureDish() {
             <div className="absolute -bottom-8 -right-4 h-40 w-40 overflow-hidden rounded-2xl border-4 border-cream shadow-xl sm:-right-10 sm:h-52 sm:w-52">
               <ImageWithFallback
                 src="/images/cevapi-grill-detail.jpg"
-                alt="Close-up detail of ćevapi on the grill showing char and texture"
+                alt="Close-up of pan-seared cured beef being cut at the table"
                 fill
                 sizes="208px"
                 className="object-cover"

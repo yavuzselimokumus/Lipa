@@ -77,9 +77,9 @@ export const restaurant = {
   ],
   hoursArePlaceholder: true,
 
-  // PLACEHOLDER — social handles to be confirmed
+  // REAL — Instagram confirmed by the restaurant; Facebook still a placeholder
   social: {
-    instagram: "https://instagram.com/lipacevapi",
+    instagram: "https://www.instagram.com/liparestaurantcevapi/",
     facebook: "https://facebook.com/lipacevapi",
   },
 
